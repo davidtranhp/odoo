@@ -57,7 +57,7 @@ msgstr "Tên hiển thị"
 #: model:ir.model.fields,field_description:website_crm_livechat.field_crm_lead__id
 #: model:ir.model.fields,field_description:website_crm_livechat.field_discuss_channel__id
 msgid "ID"
-msgstr "ID"
+msgstr ""
 
 #. module: website_crm_livechat
 #: model:ir.model,name:website_crm_livechat.model_crm_lead

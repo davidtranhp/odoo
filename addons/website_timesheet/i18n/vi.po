@@ -34,4 +34,4 @@ msgstr "Tên hiển thị"
 #. module: website_timesheet
 #: model:ir.model.fields,field_description:website_timesheet.field_account_analytic_line__id
 msgid "ID"
-msgstr "ID"
+msgstr ""

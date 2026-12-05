@@ -27,7 +27,7 @@ msgstr "Tên hiển thị"
 #. module: website_crm_sms
 #: model:ir.model.fields,field_description:website_crm_sms.field_website_visitor__id
 msgid "ID"
-msgstr "ID"
+msgstr ""
 
 #. module: website_crm_sms
 #: model:ir.model,name:website_crm_sms.model_website_visitor

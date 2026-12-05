@@ -93,7 +93,7 @@ msgstr "Chúng tôi có thể giới thiệu công ty bạn như thế nào?"
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth__id
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth_category__id
 msgid "ID"
-msgstr "ID"
+msgstr ""
 
 #. module: website_event_booth_exhibitor
 #: model:ir.model.fields,help:website_event_booth_exhibitor.field_event_booth__use_sponsor
@@ -115,7 +115,7 @@ msgstr "Hình ảnh"
 #. module: website_event_booth_exhibitor
 #: model_terms:ir.ui.view,arch_db:website_event_booth_exhibitor.event_booth_registration_details
 msgid "Slogan"
-msgstr "Slogan"
+msgstr ""
 
 #. module: website_event_booth_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth__sponsor_id
@@ -126,7 +126,7 @@ msgstr "Nhà tài trợ"
 #. module: website_event_booth_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth__sponsor_website_description
 msgid "Sponsor Description"
-msgstr "Chi tiết nhà tài trợ"
+msgstr "Mô tả nhà tài trợ"
 
 #. module: website_event_booth_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth__sponsor_email
@@ -152,7 +152,7 @@ msgstr "Tên nhà tài trợ"
 #. module: website_event_booth_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth__sponsor_phone
 msgid "Sponsor Phone"
-msgstr "Số ĐT nhà tài trợ"
+msgstr "Điện thoại nhà tài trợ"
 
 #. module: website_event_booth_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth__sponsor_subtitle
@@ -162,14 +162,14 @@ msgstr "Slogan nhà tài trợ"
 #. module: website_event_booth_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_exhibitor.field_event_booth_category__exhibitor_type
 msgid "Sponsor Type"
-msgstr "Kiểu Tài trợ"
+msgstr "Loại tài trợ"
 
 #. module: website_event_booth_exhibitor
 #: model_terms:ir.ui.view,arch_db:website_event_booth_exhibitor.event_booth_category_view_search
 msgid "Sponsor type"
-msgstr "Kiểu tài trợ"
+msgstr "Loại tài trợ"
 
 #. module: website_event_booth_exhibitor
 #: model_terms:ir.ui.view,arch_db:website_event_booth_exhibitor.event_booth_category_view_form
 msgid "Sponsorship"
-msgstr "Chương trình tài trợ"
+msgstr "Tài trợ"

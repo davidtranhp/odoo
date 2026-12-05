@@ -32,7 +32,7 @@ msgstr "Đăng ký sự kiện"
 #. module: website_event_crm
 #: model:ir.model.fields,field_description:website_event_crm.field_event_registration__id
 msgid "ID"
-msgstr "ID"
+msgstr ""
 
 #. module: website_event_crm
 #. odoo-python

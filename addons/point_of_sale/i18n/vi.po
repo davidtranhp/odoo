@@ -123,7 +123,7 @@ msgstr "%(title)s %(product_name)s với %(taxes)s"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/screens/receipt_screen/receipt/order_receipt.js:0
 msgid "%(vatLabel)s: %(vatId)s"
-msgstr "%(vatLabel)s: %(vatId)s"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -261,6 +261,36 @@ msgid ""
 "                </div>\n"
 "            "
 msgstr ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"                    <t t-set=\"client_name\" t-"
+"value=\"object.partner_id.name\"/>\n"
+"                    <t t-set=\"store_name\" t-"
+"value=\"object.config_id.name\"/>\n"
+"                    <t t-set=\"tz\" t-"
+"value=\"object.company_id.partner_id.tz\"/>\n"
+"                    <t t-set=\"lg\" t-value=\"object.partner_id.lang or "
+"user.lang\"/>\n"
+"                    <div>\n"
+"                        <t t-if=\"client_name\">Xin chào <t t-"
+"out=\"client_name\">Client name</t>,</t>\n"
+"                        <t t-else=\"\">Xin chào,</t>\n"
+"                    </div>\n"
+"                    <br/>\n"
+"                    <div>Cảm ơn bạn đã mua hàng tại <t t-"
+"out=\"store_name\">Store name</t>!</div>\n"
+"                    <div>Đính kèm là phiếu tính tiền cho giao dịch mua hàng "
+"vào <span><t t-out=\"format_datetime(dt=object.date_order, tz=tz, "
+"dt_format=&quot;EEEE d MMMM&quot;,                          lang_code=lg) or "
+"''\">date</t> <t t-out=\"format_time(time=object.date_order, tz=tz, "
+"time_format='short',                          lang_code=lg)\">time</t>.</"
+"span>\n"
+"                    </div>\n"
+"                    <br/>\n"
+"                    <div>Trân trọng,</div>\n"
+"                    <br/>\n"
+"                    <t t-out=\"store_name\">Store name</t>\n"
+"                </div>\n"
+"            "
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
@@ -837,7 +867,7 @@ msgstr "Kiểm soát tiền mặt nâng cao"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Adyen"
-msgstr "Adyen"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_adyen
@@ -1365,7 +1395,7 @@ msgstr "Dòng sao kê ngân hàng"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/backend/pos_kanban_view/pos_kanban_view.js:0
 msgid "Bar"
-msgstr "Bar"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -1427,7 +1457,7 @@ msgstr "Chênh lệch trước khi đóng ca"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.ticket_validation_screen
 msgid "Billing address:"
-msgstr "Địa chỉ lập hóa đơn:"
+msgstr "Địa chỉ xuất hóa đơn:"
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_bill_form
@@ -1492,7 +1522,7 @@ msgstr ""
 #. module: point_of_sale
 #: model:ir.model,name:point_of_sale.model_pos_bus_mixin
 msgid "Bus Mixin"
-msgstr "Bus Mixin"
+msgstr ""
 
 #. module: point_of_sale
 #: model:product.template,name:point_of_sale.product_butter_croissant_product_template
@@ -2274,7 +2304,7 @@ msgstr "Gộp các khoản thanh toán POS %(payment_method)s từ %(session)s"
 #. module: point_of_sale
 #: model:product.template,description_sale:point_of_sale.product_t_shirt_pants_product_template
 msgid "Combo"
-msgstr "Combo"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.ui.menu,name:point_of_sale.menu_product_combo
@@ -2790,7 +2820,7 @@ msgstr "URL cổng thông tin khách hàng"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/customer_display/customer_display_qr_code_popup.xml:0
 msgid "Customer QR Code"
-msgstr ""
+msgstr "Mã QR màn hình khách hàng"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -2869,7 +2899,7 @@ msgstr "Ngày"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/components/popups/date_picker_popup/date_picker_popup.js:0
 msgid "DatePicker"
-msgstr "DatePicker"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -3277,7 +3307,7 @@ msgstr "Tên hiển thị"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/customer_display/customer_display_qr_code_popup.xml:0
 msgid "Display QR"
-msgstr ""
+msgstr "Hiển thị mã QR"
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
@@ -3363,7 +3393,7 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/utils/debug/debug_widget.xml:0
 msgid "EAN-13"
-msgstr "EAN-13"
+msgstr ""
 
 #. module: point_of_sale
 #: model_terms:ir.actions.act_window,help:point_of_sale.action_pos_printer_form
@@ -3433,7 +3463,7 @@ msgstr "Cân điện tử"
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_order__email
 msgid "Email"
-msgstr "Email"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_order__user_id
@@ -3758,7 +3788,7 @@ msgstr "Biểu tượng Font Awesome, ví dụ: fa-tasks"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/backend/pos_kanban_view/pos_kanban_view.js:0
 msgid "Food, but over the counter"
-msgstr "Food, but over the counter"
+msgstr ""
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
@@ -3940,7 +3970,7 @@ msgstr "Mũ trùm đầu xanh lục"
 #: code:addons/point_of_sale/static/src/app/screens/scale_screen/scale_screen.xml:0
 #: code:addons/point_of_sale/static/src/customer_display/customer_display.xml:0
 msgid "Gross Weight:"
-msgstr "Tổng khối lượng:"
+msgstr "Khối lượng cả bì:"
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_uom_uom__is_pos_groupable
@@ -4006,7 +4036,7 @@ msgstr ""
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Header"
-msgstr "Header"
+msgstr ""
 
 #. module: point_of_sale
 #: model:product.template,description_sale:point_of_sale.product_multigrain_bread_product_template
@@ -4172,7 +4202,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:point_of_sale.field_stock_warehouse__id
 #: model:ir.model.fields,field_description:point_of_sale.field_uom_uom__id
 msgid "ID"
-msgstr "ID"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -4721,7 +4751,7 @@ msgstr "Ngôn ngữ"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.pos_session_sales_details
 msgid "Laptop"
-msgstr "Laptop"
+msgstr ""
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.pos_session_sales_details
@@ -4919,7 +4949,7 @@ msgstr "Liên kết giữa sản phẩm và ĐVT của chúng"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/customer_display/customer_display_qr_code_popup.xml:0
 msgid "Link copied to clipboard"
-msgstr ""
+msgstr "Đã sao chép liên kết vào bộ nhớ tạm"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -5062,7 +5092,7 @@ msgstr "Đăng nhập bằng Nhân viên"
 #: code:addons/point_of_sale/static/src/app/screens/login_screen/login_screen.xml:0
 #: code:addons/point_of_sale/static/src/app/screens/receipt_screen/receipt/receipt_header/receipt_header.xml:0
 msgid "Logo"
-msgstr "Logo"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_pack_operation_lot__lot_name
@@ -5170,7 +5200,7 @@ msgstr "Thủ công"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.report_userlabel
 msgid "Marc Demo"
-msgstr "Marc Demo"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_order__margin
@@ -5228,7 +5258,7 @@ msgstr ""
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Mercado Pago"
-msgstr "Mercado Pago"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_mercado_pago
@@ -5363,7 +5393,7 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/components/product_info_banner/product_info_banner.xml:0
 msgid "N/A"
-msgstr "N/A"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -5390,7 +5420,7 @@ msgstr "Tên"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/screens/receipt_screen/receipt/order_receipt.xml:0
 msgid "Need an invoice?"
-msgstr ""
+msgstr "Bạn cần hóa đơn?"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -5637,7 +5667,7 @@ msgstr "Không tìm thấy sản phẩm nào cho"
 #. odoo-python
 #: code:addons/point_of_sale/controllers/main.py:0
 msgid "No sale order found."
-msgstr "Không tìm thấy đơn bán nào."
+msgstr "Không tìm thấy đơn hàng nào."
 
 #. module: point_of_sale
 #: model_terms:ir.actions.act_window,help:point_of_sale.action_pos_session
@@ -5803,7 +5833,7 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/screens/receipt_screen/receipt/order_receipt.xml:0
 msgid "Odoo"
-msgstr "Odoo"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -5937,7 +5967,7 @@ msgstr "Mở ngăn kéo đựng tiền"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/customer_display/customer_display_qr_code_popup.xml:0
 msgid "Open Customer Display"
-msgstr ""
+msgstr "Mở màn hình khách hàng"
 
 #. module: point_of_sale
 #: model:ir.model.fields,help:point_of_sale.field_pos_payment_method__open_session_ids
@@ -6395,7 +6425,7 @@ msgstr "Đã thanh toán"
 #. module: point_of_sale
 #: model:product.template,name:point_of_sale.product_pain_au_chocolat_product_template
 msgid "Pain au Chocolat"
-msgstr "Pain au Chocolat"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_category__parent_id
@@ -6490,7 +6520,7 @@ msgstr "Nội dung thanh toán"
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_payment__payment_status
 msgid "Payment Status"
-msgstr "Tình trạng thanh toán"
+msgstr "Trạng thái thanh toán"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -6625,7 +6655,7 @@ msgstr "Phiếu xuất kho"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Pine Labs"
-msgstr "Pine Labs"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_pine_labs
@@ -7107,7 +7137,7 @@ msgstr "Ca bán hàng"
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_config__is_posbox
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_is_posbox
 msgid "PosBox"
-msgstr "PosBox"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -7265,7 +7295,7 @@ msgstr "Bảng giá"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Pricer"
-msgstr "Pricer"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_pricer
@@ -7633,7 +7663,7 @@ msgstr "Cảnh báo Proxy"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "QFPay"
-msgstr "QFPay"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_qfpay
@@ -7712,7 +7742,7 @@ msgstr "Đánh giá"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Razorpay"
-msgstr "Razorpay"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_razorpay
@@ -8274,7 +8304,7 @@ msgstr "Quét"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/customer_display/customer_display_qr_code_popup.xml:0
 msgid "Scan QR"
-msgstr ""
+msgstr "Quét mã QR"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -8952,7 +8982,7 @@ msgstr "Lưu trữ các đơn hàng đã chỉnh sửa trong backend"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Stripe"
-msgstr "Stripe"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_stripe
@@ -9052,7 +9082,7 @@ msgstr "Trừ bì"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/customer_display/customer_display.xml:0
 msgid "Tare Weight:"
-msgstr "Trọng lượng bì:"
+msgstr "Khối lượng bì:"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -9081,7 +9111,7 @@ msgstr "Nhóm thuế"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/screens/receipt_screen/receipt/order_receipt.js:0
 msgid "Tax ID: %(vatId)s"
-msgstr "ID thuế: %(vatId)s"
+msgstr "Mã số thuế: %(vatId)s"
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__price_subtotal_incl
@@ -9261,7 +9291,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/point_of_sale/controllers/main.py:0
 msgid "The Ticket Number should be at least 12 characters long."
-msgstr ""
+msgstr "Số phiếu phải có ít nhất 12 ký tự."
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -9982,7 +10012,7 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/customer_display/customer_display_qr_code_popup.xml:0
 msgid "This device"
-msgstr ""
+msgstr "Thiết bị này"
 
 #. module: point_of_sale
 #: model:ir.model.fields,help:point_of_sale.field_pos_config__amount_authorized_diff
@@ -10419,7 +10449,7 @@ msgstr "BỎ CHỌN"
 #. module: point_of_sale
 #: model:ir.model.fields.selection,name:point_of_sale.selection__res_company__point_of_sale_ticket_portal_url_display_mode__url
 msgid "URL"
-msgstr "URL"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-python
@@ -10638,13 +10668,13 @@ msgstr "Nhãn người dùng"
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_order_line__uuid
 #: model:ir.model.fields,field_description:point_of_sale.field_pos_payment__uuid
 msgid "Uuid"
-msgstr "Uuid"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/screens/receipt_screen/receipt/receipt_header/receipt_header.xml:0
 msgid "VAT"
-msgstr "GTGT"
+msgstr "Mã số thuế"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -10701,7 +10731,7 @@ msgstr "Hiển thị với tất cả"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
 msgid "Viva.com"
-msgstr "Viva.com"
+msgstr ""
 
 #. module: point_of_sale
 #: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__module_pos_viva_com
@@ -10767,7 +10797,7 @@ msgstr "Lịch sử trao đổi trên website"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/customer_display/customer_display.xml:0
 msgid "Weighing Product:"
-msgstr "Cân sản phẩm:"
+msgstr "Sản phẩm đang cân:"
 
 #. module: point_of_sale
 #: model:ir.model.fields.selection,name:point_of_sale.selection__barcode_rule__type__weight
@@ -10778,7 +10808,7 @@ msgstr "Sản phẩm bán theo cân"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/customer_display/customer_display.xml:0
 msgid "Welcome."
-msgstr "Xin chào."
+msgstr "Chào mừng bạn."
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -10894,6 +10924,8 @@ msgid ""
 "You can either use it on this device or scan the QR code to display it on "
 "another device"
 msgstr ""
+"Bạn có thể dùng ngay trên thiết bị này hoặc quét mã QR để hiển thị trên "
+"thiết bị khác"
 
 #. module: point_of_sale
 #. odoo-python
@@ -11261,7 +11293,7 @@ msgstr "bằng email"
 #. odoo-python
 #: code:addons/point_of_sale/models/pos_preset.py:0
 msgid "default_preset_id"
-msgstr "default_preset_id"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -11348,7 +11380,7 @@ msgstr "Máy in ePOS"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_pos_form
 msgid "email"
-msgstr "email"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -11364,7 +11396,7 @@ msgstr "điền vào tất cả thông tin liên quan"
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.ticket_validation_screen
 msgid "for"
-msgstr "cho"
+msgstr "giá"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -11403,7 +11435,7 @@ msgstr ""
 #: code:addons/point_of_sale/models/pos_order.py:0
 #: code:addons/point_of_sale/models/pos_session.py:0
 msgid "id"
-msgstr "id"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -11514,12 +11546,12 @@ msgstr ""
 #. odoo-python
 #: code:addons/point_of_sale/models/pos_preset.py:0
 msgid "preset_id"
-msgstr "preset_id"
+msgstr ""
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.ticket_request_with_code
 msgid "qx9h1"
-msgstr "qx9h1"
+msgstr ""
 
 #. module: point_of_sale
 #. odoo-python
